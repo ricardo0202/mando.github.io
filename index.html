@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ricardo Maldonado UI | Contacto</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>Ricardo UI</h2>
+        <nav>
+            <a href="#">Inicio</a>
+            <a href="#">Servicios</a>
+            <a href="#">Perfil</a>
+            <a href="#" class="active">Contacto</a>
+        </nav>
+    </aside>
+
+    <main class="content">
+        <h1>Contacto</h1>
+
+        <form id="contactForm">
+            <input type="text" id="nombre" placeholder="Nombre completo">
+            <input type="email" id="email" placeholder="Correo electrónico">
+            <textarea id="mensaje" placeholder="Mensaje"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+
+        <p id="resultado"></p>
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
